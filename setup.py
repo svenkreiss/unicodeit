@@ -30,4 +30,10 @@ setup(
             'pycodestyle',
         ],
     },
+
+    entry_points={
+        'console_scripts': [
+            'unicodeit = unicodeit.cli:main',
+        ],
+    },
 )
