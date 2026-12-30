@@ -36,3 +36,8 @@ def test_combining_not_in_replacement():
 
 def test_incomplete_combiningmark():
     assert unicodeit.replace('\\breve{') == '\\breve{'
+
+
+def test_square_brackets():
+    assert unicodeit.replace('\\lbrack') == '['
+    assert unicodeit.replace('\\rbrack') == ']'
